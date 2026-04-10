@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Core Solutions Products - Railway Fabrication and HVAC Air Distribution Products for industrial and engineering processes." />
+  <title>Products | Core Solutions | Premium Industrial Manufacturing</title>
+  <!-- ========================= FONTS ========================= -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Barlow+Condensed:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- ========================= ICONS ========================= -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- ========================= AOS ANIMATION ========================= -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+
+  <link rel="stylesheet" href="assets/css/style.css" />
+
+</head>
+<body>
+
+  <!-- ========================= TOP CONTACT BAR ========================= -->
+  <div class="top-bar" role="complementary" aria-label="Contact information bar">
+    <div class="container">
+      <div class="top-bar__left">
+        <a href="https://maps.app.goo.gl/7gVyaQRKncPqpgfr7" target="_blank" rel="noopener noreferrer" aria-label="Our office address on Google Maps">
+          <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+          No. 136, Papparambakkam Main Road, Mannur Village, Sriperumbudur -602105
+        </a>
+        <a href="mailto:marketing.coresolutions@gmail.com" aria-label="Send us an email">
+          <i class="fas fa-envelope" aria-hidden="true"></i>
+          marketing.coresolutions@gmail.com
+        </a>
+        <a href="tel:+917358098082" aria-label="Call us at +91 7358098082">
+          <i class="fas fa-phone" aria-hidden="true"></i>
+          +91 7358098082
+        </a>
+      </div>
+      <div class="top-bar__right">
+        <div class="top-bar__socials" aria-label="Follow us on social media">
+          <a href="#" aria-label="Follow us on Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Follow us on Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="Connect on LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================= NAVIGATION ========================= -->
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container">
+
+      <a href="#hero" class="navbar__logo" aria-label="Core Solutions – back to top">
+        <div class="logo-text">
+          <img src="assets/img/logo.png" alt="Core Solutions logo">
+          <div class="logo-name">
+            <strong>Core</strong>
+            <span>Solutions</span>
+          </div>
+        </div>
+      </a>
+
+      <div class="navbar__menu" id="navMenu" role="menubar" aria-label="Site navigation">
+        <a href="index.html"       role="menuitem">Home</a>
+        <a href="about.html"      role="menuitem">About Us</a>
+        <a href="services.html"   role="menuitem">Services</a>
+        <a href="products.html"   class="active" aria-current="page">Products</a>
+        <a href="technologies.html" role="menuitem">Technologies</a>
+        <!-- <a href="clients.html"    role="menuitem">Clients</a> -->
+        <a href="contact.html"    role="menuitem" class="navbar__cta">Contact Us</a>
+      </div>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navMenu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ══ HERO BANNER ══ -->
+    <section class="hero-banner" role="img" aria-label="Industrial manufacturing facility">
+      <img
+        class="hero-bg"
+        src="assets/img/cobanner.jpg"
+        alt="Industrial manufacturing facility interior"
+        loading="eager"
+        fetchpriority="high"
+      />
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="hero-content">
+        <h1>Products</h1>
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <i class="fas fa-chevron-right"></i>
+          <span class="current" aria-current="page">Products</span>
+        </nav>
+      </div>
+    </section>
+
+  <!-- ══ SECTION HEADER ══ -->
+  <div class="section-header">
+  <h2 class="section-title">Our Core Solutions <br><span>Affinity With Metals</span></h2>
+  <p class="section-desc">
+    We support critical industries including wind energy, railways, automobile, and 
+    construction with precision-engineered solutions.
+  </p>
+</div>
+
+  <!-- PRODUCTS SECTION -->
+<section class="products-section">
+
+  <!-- TABS -->
+  <div class="prod-tabs" role="tablist">
+    <button class="prod-tab active" onclick="switchTab(this,'railway')" role="tab">🚂 Railway</button>
+    <button class="prod-tab" onclick="switchTab(this,'construction')" role="tab">🏗️ Construction</button>
+    <button class="prod-tab" onclick="switchTab(this,'automobile')" role="tab">🚗 Automobile</button>
+    <button class="prod-tab" onclick="switchTab(this,'wind')" role="tab">💨 Wind Energy</button>
+  </div>
+
+  <!-- RAILWAY -->
+  <div class="prod-panel active" id="tab-railway">
+    <div class="sub-section-header">
+      <h3>Railway – Fabrication</h3>
+      <p>State-of-the-art metal parts for railway trains in compliance with international quality norms.</p>
+    </div>
+    <div class="prod-list-grid">
+      <div class="prod-item"><div class="prod-icon">🔩</div><div><h4>Side Wall</h4><p>Precision-fabricated steel side panels for structural integrity and passenger safety.</p></div></div>
+      <div class="prod-item"><div class="prod-icon">🏗️</div><div><h4>Roof</h4><p>High-strength metal roofing assemblies for extreme environmental conditions.</p></div></div>
+      <div class="prod-item"><div class="prod-icon">⚙️</div><div><h4>Underframe</h4><p>Robust chassis structures forming the foundational load-bearing assembly of railway coaches.</p></div></div>
+      <div class="prod-item"><div class="prod-icon">🧱</div><div><h4>End Wall</h4><p>Structural end-wall panels for impact resistance and aerodynamic stability.</p></div></div>
+      <div class="prod-item"><div class="prod-icon">🚄</div><div><h4>Nose Cone</h4><p>Aerodynamically optimised nose assemblies for modern high-speed rail applications.</p></div></div>
+      <div class="prod-item"><div class="prod-icon">🚪</div><div><h4>Doors & Windows</h4><p>Precisely engineered door and window frames for smooth operation and long service life.</p></div></div>
+    </div>
+  </div>
+
+  <!-- CONSTRUCTION -->
+  <div class="prod-panel" id="tab-construction">
+    <div class="sub-section-header">
+      <h3>Construction – Fabrication</h3>
+      <p>High-quality sheet metal and laser-cut components ensuring structural precision and durability.</p>
+    </div>
+    <div class="prod-list-grid">
+      <div class="prod-item"><div class="prod-icon">🔥</div><div><h4>Fire Rated Doors</h4><p>Maximum fire resistance and safety compliance for commercial buildings.</p></div></div>
+      <div class="prod-item"><div class="prod-icon">🚪</div><div><h4>Steel Doors</h4><p>Heavy-duty steel doors engineered for strength and long-term durability.</p></div></div>
+      <div class="prod-item"><div class="prod-icon">🆘</div><div><h4>Emergency Doors</h4><p>Quick-release emergency exit doors meeting international safety standards.</p></div></div>
+      <div class="prod-item"><div class="prod-icon">🏗️</div><div><h4>Structural Steel Components</h4><p>Custom beams, columns and brackets for construction projects.</p></div></div>
+      <div class="prod-item"><div class="prod-icon">🪟</div><div><h4>Metal Cladding Panels</h4><p>Laser-cut panels for aesthetic finishes and weatherproof facade protection.</p></div></div>
+      <div class="prod-item"><div class="prod-icon">🏠</div><div><h4>Roofing Sheet Components</h4><p>Precision-formed roofing sheets and metal frameworks for industrial buildings.</p></div></div>
+    </div>
+  </div>
+
+  <!-- AUTOMOBILE -->
+  <div class="prod-panel" id="tab-automobile">
+    <div class="sub-section-header">
+      <h3>Automobile – Fabrication</h3>
+      <p>Precision sheet metal components meeting stringent automotive quality and dimensional accuracy requirements.</p>
+    </div>
+    <div class="prod-list-grid">
+      <div class="prod-item"><div class="prod-icon">🚗</div><div><h4>Body Panels</h4><p>High-precision laser-cut body panels for automotive OEMs with perfect fit and finish.</p></div></div>
+      <div class="prod-item"><div class="prod-icon">⚙️</div><div><h4>Chassis Components</h4><p>High-tensile steel chassis parts for cars, trucks and heavy vehicles.</p></div></div>
+      <div class="prod-item"><div class="prod-icon">🌡️</div><div><h4>Exhaust & Heat Shields</h4><p>Thermally resistant shields protecting vehicle components from exhaust heat.</p></div></div>
+      <div class="prod-item"><div class="prod-icon">🔧</div><div><h4>Bracket & Mounting Parts</h4><p>Custom brackets, clamps and mounting hardware for automotive assembly.</p></div></div>
+      <div class="prod-item"><div class="prod-icon">🚪</div><div><h4>Door Frames & Pillars</h4><p>Precision-formed door frames and pillars ensuring vehicle rigidity and safety.</p></div></div>
+      <div class="prod-item"><div class="prod-icon">⛽</div><div><h4>Fuel Tank Components</h4><p>Leak-proof sheet metal fuel tank parts to automotive safety standards.</p></div></div>
+    </div>
+  </div>
+
+  <!-- WIND ENERGY -->
+  <div class="prod-panel" id="tab-wind">
+    <div class="sub-section-header">
+      <h3>Wind Energy – Fabrication</h3>
+      <p>Precision-fabricated components supporting India's renewable energy growth with reliable, high-quality parts.</p>
+    </div>
+    <div class="prod-list-grid">
+      <div class="prod-item"><div class="prod-icon">🔩</div><div><h4>Tower Flanges</h4><p>Heavy-duty precision-cut flanges for secure wind turbine tower connections.</p></div></div>
+      <div class="prod-item"><div class="prod-icon">🛡️</div><div><h4>Nacelle Cover Panels</h4><p>Weatherproof enclosures protecting wind turbine generators from harsh conditions.</p></div></div>
+      <div class="prod-item"><div class="prod-icon">⚙️</div><div><h4>Hub Components</h4><p>Rotor hub parts built to withstand high rotational stress in wind applications.</p></div></div>
+      <div class="prod-item"><div class="prod-icon">🔌</div><div><h4>Cable Tray & Supports</h4><p>Laser-cut cable trays and supports for turbine wiring and electrical systems.</p></div></div>
+      <div class="prod-item"><div class="prod-icon">🏗️</div><div><h4>Base Frame Structures</h4><p>Robust steel base frames for stable wind turbine tower installation.</p></div></div>
+      <div class="prod-item"><div class="prod-icon">🔗</div><div><h4>Transition Pieces</h4><p>Fabricated sections connecting offshore turbine monopiles to tower structures.</p></div></div>
+    </div>
+  </div>
+
+</section>
+
+<div class="section-header">
+  <h2 class="section-title">Our Core Solutions <br><span>Products</span></h2>
+  <p class="section-desc">
+    Our innovative products & solutions have put forth a wide spectrum of industrial 
+    and engineering processes across industries.
+  </p>
+</div>
+
+<!-- PRODUCT GRID SECTION -->
+<section class="cs-product-section">
+    <div class="cs-product-container">
+
+        <div class="cs-product-card">
+            <div class="cs-product-img">
+                <img src="assets/img/firedoor.jpg" alt="Fire Rated Door">
+            </div>
+            <div class="cs-product-title">Fire Rated Door</div>
+        </div>
+
+        <div class="cs-product-card">
+            <div class="cs-product-img">
+                <img src="assets/img/steeldoor.webp" alt="Steel Door">
+            </div>
+            <div class="cs-product-title">Steel Door</div>
+        </div>
+
+        <div class="cs-product-card">
+            <div class="cs-product-img">
+                <img src="assets/img/Emergency-Exit-Doors.jpg" alt="Emergency Door">
+            </div>
+            <div class="cs-product-title">Emergency Door</div>
+        </div>
+
+        <div class="cs-product-card">
+            <div class="cs-product-img">
+                <img src="assets/img/Clearnoom-Door.jpg" alt="Clean Room Door (Puff Door)">
+            </div>
+            <div class="cs-product-title">Clean Room Door (Puff Door)</div>
+        </div>
+
+        <div class="cs-product-card">
+            <div class="cs-product-img">
+                <img src="assets/img/img1.jpg" alt="Industrial Frame Structure Assembly">
+            </div>
+            <div class="cs-product-title">Industrial Frame Structure Assembly</div>
+        </div>
+
+        <div class="cs-product-card">
+            <div class="cs-product-img">
+                <img src="assets/img/img2.jpg" alt="Heavy Equipment Cabin Enclosure">
+            </div>
+            <div class="cs-product-title">Heavy Equipment Cabin Enclosure</div>
+        </div>
+
+        <div class="cs-product-card">
+            <div class="cs-product-img">
+                <img src="assets/img/img4.jpg" alt="Heavy-Duty Vehicle Chassis Frame">
+            </div>
+            <div class="cs-product-title">Heavy-Duty Vehicle Chassis Frame</div>
+        </div>
+
+        <div class="cs-product-card">
+            <div class="cs-product-img">
+                <img src="assets/img/img5.jpg" alt="Roto Core Precision Assembly Unit">
+            </div>
+            <div class="cs-product-title">Roto Core Precision Assembly Unit</div>
+        </div>
+
+        <div class="cs-product-card">
+            <div class="cs-product-img">
+                <img src="assets/img/img6.jpg" alt="Hydraulic Oil Tank Reservoir">
+            </div>
+            <div class="cs-product-title">Hydraulic Oil Tank Reservoir</div>
+        </div>
+
+        <div class="cs-product-card">
+            <div class="cs-product-img">
+                <img src="assets/img/img7.jpg" alt="Industrial Loader Bucket Attachment">
+            </div>
+            <div class="cs-product-title">Industrial Loader Bucket Attachment</div>
+        </div>
+
+        <div class="cs-product-card">
+            <div class="cs-product-img">
+                <img src="assets/img/img8.jpg" alt="Sheet Metal Fabrication Components Set">
+            </div>
+            <div class="cs-product-title">Sheet Metal Fabrication Components Set</div>
+        </div>
+
+    </div>
+</section>
+
+  <!-- ══ FOOTER ══ -->
+  <!-- ========================= FOOTER START ========================= -->
+  <footer class="footer" id="contact" role="contentinfo">
+    <div class="container">
+
+      <!-- Brand Column -->
+      <div class="footer__brand">
+        <a href="#hero" class="navbar__logo" style="gap:12px;" aria-label="Core Solutions Home">
+          <div class="logo-icon" aria-hidden="true">CS</div>
+          <div class="logo-text">
+            <strong style="color:var(--white);">Core Solutions</strong>
+            <!-- <span>Pvt Ltd</span> -->
+          </div>
+        </a>
+        <p>
+          Precision sheet metal fabrication for India's leading industries. ISO · 9001:2015 and TUV certified, with over 5 years of engineering excellence from Chennai.
+        </p>
+        <div class="footer__socials" aria-label="Social media links">
+          <a href="#" class="footer__social-btn" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="footer__social-btn" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="footer__social-btn" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+
+      <!-- Location Column -->
+      <div class="footer__col">
+        <h4>Location</h4>
+        <div class="footer__contact-item">
+          <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+          <p>
+            No. 136, Papparambakkam Main
+            Road, Mannur Village,
+            Sriperumbudur -602105
+          </p>
+        </div>
+        <!-- <div class="footer__contact-item">
+          <i class="fas fa-industry" aria-hidden="true"></i>
+          <p>
+            <strong>Manufacturing Unit II</strong>
+            Survey Village, Near New Margosa Road,<br>
+            Thiruvallur District – 601102
+          </p>
+        </div> -->
+      </div>
+
+      <!-- Quick Links Column -->
+      <div class="footer__col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#products">Products</a></li>
+          <li><a href="#industries">Industries</a></li>
+          <li><a href="#clients">Clients</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <!-- Services + Contact Column -->
+      <div class="footer__col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Laser Cutting</a></li>
+          <li><a href="#services">Laser Welding</a></li>
+          <li><a href="#services">Spot Welding</a></li>
+          <li><a href="#services">Bending</a></li>
+          <li><a href="#services">Shearing</a></li>
+          <li><a href="#services">Turret Punching</a></li>
+        </ul>
+        <div style="margin-top:26px;">
+          <h4>Contact</h4>
+          <div class="footer__contact-item">
+            <i class="fas fa-envelope" aria-hidden="true"></i>
+            <p><a href="mailto:marketing.coresolutions@gmail.com" style="color:rgba(255,255,255,0.5);">marketing.coresolutions@gmail.com</a></p>
+          </div>
+          <div class="footer__contact-item">
+            <i class="fas fa-phone" aria-hidden="true"></i>
+            <p><a href="tel:+917358098082" style="color:rgba(255,255,255,0.5);">+91 73580 98082</a></p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Footer Bottom Bar -->
+    <div class="footer__bottom">
+      <p>
+  &copy; <span id="year"></span> <span>Core Solutions</span>. All Rights Reserved. | 
+  Developed by <a href="https://softwaredevelopmentandgraphicdesign.tech/" target="_blank" rel="noopener noreferrer" style="color: #00b4ff;">SDGD</a>
+</p>
+    </div>
+  </footer>
+  <!-- FOOTER END -->
+
+  <!-- ========================= SCROLL TO TOP BUTTON ========================= -->
+  <button id="scrollTop" aria-label="Scroll back to top of page">
+    <i class="fas fa-chevron-up" aria-hidden="true"></i>
+  </button>
+
+  <!-- ========================= SCRIPTS ========================= -->
+  <!-- AOS Library -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+
+  <script src="assets/js/main.js"></script>
+
+<script>
+    /* =========================
+       INITIALISE AOS
+    ========================= */
+    AOS.init({
+      duration: 700,
+      once: true,
+      offset: 80,
+      easing: 'ease-out-cubic'
+    });
+</script>
+
+</body>
+</html>

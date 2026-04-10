@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contact Core Solutions | Premium Industrial Manufacturing Solutions. Reach our Chennai and Thiruvallur units for Laser Cutting, Welding, Powder Coating and more." />
+  <title>Contact Us | Core Solutions | Premium Industrial Manufacturing</title>
+  <!-- ========================= FONTS ========================= -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Barlow+Condensed:wght@400;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- ========================= ICONS ========================= -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+  <!-- ========================= AOS ANIMATION ========================= -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css" />
+
+  <link rel="stylesheet" href="assets/css/style.css" />
+
+</head>
+<body>
+
+  <!-- ========================= PAGE LOADER ========================= -->
+  <!-- <div class="page-loader" id="pageLoader" role="status" aria-label="Loading">
+    <div class="loader-inner">
+      <div class="loader-ring"></div>
+      <p>Dynamic Air Engineering</p>
+    </div>
+  </div> -->
+
+  <!-- ========================= TOP CONTACT BAR ========================= -->
+  <div class="top-bar" role="complementary" aria-label="Contact information bar">
+    <div class="container">
+      <div class="top-bar__left">
+        <a href="https://maps.app.goo.gl/7gVyaQRKncPqpgfr7" target="_blank" rel="noopener noreferrer" aria-label="Our office address on Google Maps">
+          <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+          No. 136, Papparambakkam Main Road, Mannur Village, Sriperumbudur -602105
+        </a>
+        <a href="mailto:marketing.coresolutions@gmail.com" aria-label="Send us an email">
+          <i class="fas fa-envelope" aria-hidden="true"></i>
+          marketing.coresolutions@gmail.com
+        </a>
+        <a href="tel:+917358098082" aria-label="Call us at +91 7358098082">
+          <i class="fas fa-phone" aria-hidden="true"></i>
+          +91 7358098082
+        </a>
+      </div>
+      <div class="top-bar__right">
+        <div class="top-bar__socials" aria-label="Follow us on social media">
+          <a href="#" aria-label="Follow us on Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" aria-label="Follow us on Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" aria-label="Connect on LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================= NAVIGATION ========================= -->
+  <nav class="navbar" id="navbar" role="navigation" aria-label="Main navigation">
+    <div class="container">
+
+      <a href="#hero" class="navbar__logo" aria-label="Core Solutions – back to top">
+        <div class="logo-text">
+          <img src="assets/img/logo.png" alt="Core Solutions logo">
+          <div class="logo-name">
+            <strong>Core</strong>
+            <span>Solutions</span>
+          </div>
+        </div>
+      </a>
+
+      <div class="navbar__menu" id="navMenu" role="menubar" aria-label="Site navigation">
+        <a href="index.html"       role="menuitem">Home</a>
+        <a href="about.html"      role="menuitem">About Us</a>
+        <a href="services.html"   role="menuitem">Services</a>
+        <a href="products.html"   role="menuitem">Products</a>
+        <a href="technologies.html" role="menuitem">Technologies</a>
+        <!-- <a href="clients.html"    role="menuitem">Clients</a> -->
+        <a href="contact.html"    class="active" aria-current="page">Contact Us</a>
+      </div>
+
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navMenu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </nav>
+
+  <main id="main-content">
+
+    <!-- ③ HERO BANNER -->
+    <section class="hero-banner" role="img" aria-label="Industrial manufacturing facility">
+      <img
+        class="hero-bg"
+        src="assets/img/conban.jpg"
+        alt="Industrial manufacturing facility interior"
+        loading="eager"
+        fetchpriority="high"
+      />
+      <div class="hero-overlay" aria-hidden="true"></div>
+      <div class="hero-content">
+        <h1>Contact Us</h1>
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a>
+          <i class="fas fa-chevron-right"></i>
+          <span class="current" aria-current="page">Contact Us</span>
+        </nav>
+      </div>
+    </section>
+
+    <!-- ④ CONTACT FORM SECTION -->
+    <section class="section" aria-labelledby="contact-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Get In Touch</p>
+          <h2 id="contact-heading">We'd Love To Hear From You</h2>
+        </div>
+
+        <div class="contact-card" role="region" aria-label="Contact form and information">
+
+          <!-- LEFT: Form -->
+          <div class="form-panel">
+            <p class="panel-eyebrow">Send A Message</p>
+            <h2 class="panel-title">GET IN TOUCH</h2>
+
+            <form id="contactForm" novalidate aria-label="Contact form">
+              <div class="form-grid">
+
+                <div class="form-group">
+                  <label for="name">Full Name <span aria-hidden="true" style="color:#e53e3e">*</span></label>
+                  <input
+                    type="text" id="name" name="name"
+                    placeholder="Your full name"
+                    required autocomplete="name"
+                    aria-required="true"
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="email">Email Address <span aria-hidden="true" style="color:#e53e3e">*</span></label>
+                  <input
+                    type="email" id="email" name="email"
+                    placeholder="your@email.com"
+                    required autocomplete="email"
+                    aria-required="true"
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="phone">Phone Number</label>
+                  <input
+                    type="tel" id="phone" name="phone"
+                    placeholder="+91 00000 00000"
+                    autocomplete="tel"
+                  />
+                </div>
+
+                <div class="form-group">
+                  <label for="location">Location / City</label>
+                  <input
+                    type="text" id="location" name="location"
+                    placeholder="Your city or location"
+                    autocomplete="address-level2"
+                  />
+                </div>
+
+                <div class="form-group full">
+                  <label for="message">Message <span aria-hidden="true" style="color:#e53e3e">*</span></label>
+                  <textarea
+                    id="message" name="message"
+                    placeholder="Tell us about your requirements or questions…"
+                    required aria-required="true"
+                  ></textarea>
+                </div>
+
+              </div><!-- /form-grid -->
+
+              <button type="submit" class="btn-submit">
+                <i class="fas fa-paper-plane" aria-hidden="true"></i>
+                Send Message
+              </button>
+
+              <div class="form-success" id="formSuccess" role="alert" aria-live="polite">
+                <i class="fas fa-check-circle" aria-hidden="true"></i>
+                Thank you! Your message has been sent. We'll get back to you shortly.
+              </div>
+            </form>
+          </div><!-- /form-panel -->
+
+          <!-- RIGHT: Info Panel -->
+          <aside class="info-panel" aria-label="Contact details">
+            <p class="panel-eyebrow">Our Details</p>
+            <h2 class="panel-title">REACH US</h2>
+
+            <!-- Address 1 -->
+            <!-- <div class="info-item">
+              <div class="info-icon" aria-hidden="true"><i class="fas fa-map-marker-alt"></i></div>
+              <div class="info-text">
+                <h4>Corporate Office & Unit – I</h4>
+                <address>
+                  No.4, Boopathy Nagar,<br />
+                  Industrial Estate, Keelkattalai,<br />
+                  Chennai – 600117
+                </address>
+              </div>
+            </div>
+
+            <hr class="info-divider" /> -->
+
+            <!-- Address 2 -->
+            <div class="info-item">
+              <div class="info-icon" aria-hidden="true"><i class="fas fa-industry"></i></div>
+              <div class="info-text">
+                <h4>Manufacturing</h4>
+                <address>
+                  No. 136, Papparambakkam Main,<br />
+                  Road, Mannur Village,<br />
+                  Sriperumbudur -602105
+                </address>
+              </div>
+            </div>
+
+            <hr class="info-divider" />
+
+            <!-- Phone -->
+            <div class="info-item">
+              <div class="info-icon" aria-hidden="true"><i class="fas fa-phone-alt"></i></div>
+              <div class="info-text">
+                <h4>Phone</h4>
+                <p>
+                  <a href="tel:+917358098082">+91 7358098082</a>
+                </p>
+              </div>
+            </div>
+
+            <hr class="info-divider" />
+
+            <!-- Email -->
+            <div class="info-item">
+              <div class="info-icon" aria-hidden="true"><i class="fas fa-envelope"></i></div>
+              <div class="info-text">
+                <h4>Email</h4>
+                <p><a href="mailto:marketing.coresolutions@gmail.com">marketing.coresolutions@gmail.com</a></p>
+              </div>
+            </div>
+
+            <!-- Social -->
+            <div class="info-socials" aria-label="Social media links">
+              <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+              <a href="#" aria-label="Twitter / X"><i class="fab fa-x-twitter" aria-hidden="true"></i></a>
+              <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
+              <a href="#" aria-label="YouTube"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+            </div>
+          </aside><!-- /info-panel -->
+
+        </div><!-- /contact-card -->
+      </div>
+    </section>
+
+    <!-- ⑤ MAPS SECTION -->
+    <section class="section section-alt" aria-labelledby="maps-heading">
+      <div class="container">
+        <div class="section-header">
+          <p class="eyebrow">Find Us</p>
+          <h2 id="maps-heading">Our Locations</h2>
+        </div>
+
+        <!-- Map 1 -->
+          <div class="map-card">
+            <div class="map-header">
+              <i class="fas fa-map-marked-alt" aria-hidden="true"></i>
+              <h3>Manufacturing Unit</h3>
+            </div>
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3355.5795583366053!2d79.9573001!3d13.035277899999999!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a528d8e10d45c69%3A0x1333124273963144!2sCORE%20SOLUTIONS!5e1!3m2!1sen!2sin!4v1773840824930!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+
+        <div class="maps-grid">
+
+        
+
+          <!-- Map 2 -->
+          <!-- <div class="map-card">
+            <div class="map-header">
+              <i class="fas fa-map-marked-alt" aria-hidden="true"></i>
+              <h3>Manufacturing Unit – II</h3>
+            </div>
+            <iframe
+              title="Manufacturing Unit II Location – Thiruvallur District"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3884.23!2d79.9!3d13.15!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a5265!2sThiruvallur%20District%2C%20Tamil%20Nadu%20631402!5e0!3m2!1sen!2sin!4v1700000000001"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+            ></iframe>
+          </div> -->
+
+        </div><!-- /maps-grid -->
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ⑥ FOOTER -->
+  <!-- ========================= FOOTER START ========================= -->
+  <footer class="footer" id="contact" role="contentinfo">
+    <div class="container">
+
+      <!-- Brand Column -->
+      <!-- Brand Column -->
+      <div class="footer__brand">
+        <a href="#hero" class="navbar__logo" style="gap:12px;" aria-label="Core Solutions Home">
+          <div class="logo-icon" aria-hidden="true">CS</div>
+          <div class="logo-text">
+            <strong style="color:var(--white);">Core Solutions</strong>
+            <!-- <span>Pvt Ltd</span> -->
+          </div>
+        </a>
+        <p>
+          Precision sheet metal fabrication for India's leading industries. ISO · 9001:2015 and TUV certified, with over 5 years of engineering excellence from Chennai.
+        </p>
+        <div class="footer__socials" aria-label="Social media links">
+          <a href="#" class="footer__social-btn" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+          <a href="#" class="footer__social-btn" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+          <a href="#" class="footer__social-btn" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+        </div>
+      </div>
+
+      <!-- Location Column -->
+      <div class="footer__col">
+        <h4>Location</h4>
+        <div class="footer__contact-item">
+          <i class="fas fa-map-marker-alt" aria-hidden="true"></i>
+          <p>
+            No. 136, Papparambakkam Main
+            Road, Mannur Village,
+            Sriperumbudur -602105
+          </p>
+        </div>
+        <!-- <div class="footer__contact-item">
+          <i class="fas fa-industry" aria-hidden="true"></i>
+          <p>
+            <strong>Manufacturing Unit II</strong>
+            Survey Village, Near New Margosa Road,<br>
+            Thiruvallur District – 601102
+          </p>
+        </div> -->
+      </div>
+
+      <!-- Quick Links Column -->
+      <div class="footer__col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#hero">Home</a></li>
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#products">Products</a></li>
+          <li><a href="#industries">Industries</a></li>
+          <li><a href="#clients">Clients</a></li>
+          <li><a href="#contact">Contact Us</a></li>
+        </ul>
+      </div>
+
+      <!-- Services + Contact Column -->
+      <div class="footer__col">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="#services">Laser Cutting</a></li>
+          <li><a href="#services">Laser Welding</a></li>
+          <li><a href="#services">Spot Welding</a></li>
+          <li><a href="#services">Bending</a></li>
+          <li><a href="#services">Shearing</a></li>
+          <li><a href="#services">Turret Punching</a></li>
+        </ul>
+        <div style="margin-top:26px;">
+          <h4>Contact</h4>
+          <div class="footer__contact-item">
+            <i class="fas fa-envelope" aria-hidden="true"></i>
+            <p><a href="mailto:marketing.coresolutions@gmail.com" style="color:rgba(255,255,255,0.5);">marketing.coresolutions@gmail.com</a></p>
+          </div>
+          <div class="footer__contact-item">
+            <i class="fas fa-phone" aria-hidden="true"></i>
+            <p><a href="tel:+917358098082" style="color:rgba(255,255,255,0.5);">+91 73580 98082</a></p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- Footer Bottom Bar -->
+    <div class="footer__bottom">
+      <p>
+  &copy; <span id="year"></span> <span>Core Solutions</span>. All Rights Reserved. | 
+  Developed by <a href="https://softwaredevelopmentandgraphicdesign.tech/" target="_blank" rel="noopener noreferrer" style="color: #00b4ff;">SDGD</a>
+</p>
+    </div>
+  </footer>
+  <!-- FOOTER END -->
+
+  <!-- ========================= SCROLL TO TOP BUTTON ========================= -->
+  <button id="scrollTop" aria-label="Scroll back to top of page">
+    <i class="fas fa-chevron-up" aria-hidden="true"></i>
+  </button>
+
+  <!-- ========================= SCRIPTS ========================= -->
+  <!-- AOS Library -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+
+  <script src="assets/js/main.js"></script>
+
+<script>
+    /* =========================
+       INITIALISE AOS
+    ========================= */
+    AOS.init({
+      duration: 700,
+      once: true,
+      offset: 80,
+      easing: 'ease-out-cubic'
+    });
+  </script>
+
+</body>
+</html>
